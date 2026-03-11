@@ -1,0 +1,2 @@
+STORE 0
+HALT

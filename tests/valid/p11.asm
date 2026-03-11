@@ -1,0 +1,7 @@
+PUSH 5
+CALL 12
+HALT
+
+DUP
+MUL
+RET
